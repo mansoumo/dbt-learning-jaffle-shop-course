@@ -21,7 +21,7 @@ orders as (
         order_id,
         customer_id,
         order_date,
-        status
+        order_status
 
     --from raw.jaffle_shop.orders
     from {{ ref('stg_jaffle_shop__orders') }}
